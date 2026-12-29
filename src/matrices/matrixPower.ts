@@ -1,4 +1,4 @@
-import { multiplyMatrices } from '../../src/index';
+import { multiplyMatrices } from './multiplyMatrices';
 
 /**
  * Calculates the power of a square matrix.
