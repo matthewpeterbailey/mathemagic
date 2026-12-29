@@ -27,6 +27,9 @@ export { multiplyMatrices } from './matrices/multiplyMatrices';
 
 // Sequences
 export { fibonacci } from './sequences/fibonacci';
+export { geometricNthTerm } from './sequences/geometricNthTerm';
+export { geometricSeriesSum } from './sequences/geometricSeriesSum';
+export { isGeometricSequence } from './sequences/isGeometricSequence';
 
 // Stats
 export { stats } from './stats/stats';
