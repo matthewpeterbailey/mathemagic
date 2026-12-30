@@ -1,4 +1,4 @@
-import { matrixPower } from '../../src/index';
+import { matrixPower } from '../matrices/matrixPower';
 /**
  * Calculates the n-th Fibonacci number using matrix exponentiation.
  * @param n The position of the Fibonacci number to calculate (must be a positive integer).

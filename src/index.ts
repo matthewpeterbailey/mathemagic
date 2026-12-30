@@ -26,6 +26,7 @@ export { matrixPower } from './matrices/matrixPower';
 export { multiplyMatrices } from './matrices/multiplyMatrices';
 
 // Sequences
+export { arithmeticNthTerm, arithmeticSeriesSum, isArithmeticSequence } from './sequences/arithmetic';
 export { fibonacci } from './sequences/fibonacci';
 
 // Stats
