@@ -21,6 +21,16 @@ export { perpendicular } from './geometry/linesAndVertices/perpendicular';
 // Geometry - Square
 export { square } from './geometry/square/square';
 
+// Geometry - 3D
+export {
+  coneVolume,
+  cylinderVolume,
+  distance3D,
+  Point3D,
+  sphereSurfaceArea,
+  sphereVolume,
+} from './geometry/threeDimensional';
+
 // Matrices
 export { matrixPower } from './matrices/matrixPower';
 export { multiplyMatrices } from './matrices/multiplyMatrices';
